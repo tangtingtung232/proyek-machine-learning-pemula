@@ -1,6 +1,3 @@
-# proyek-machine-learning-pemula
-Proyek akhir Dicoding Belajar Machine Learning untuk Pemula: clustering dan klasifikasi dengan Python
-
 # Proyek Machine Learning untuk Pemula
 
 Proyek akhir saya di kelas Belajar Machine Learning untuk Pemula dari Dicoding. Di proyek ini saya mengolah data transaksi pelanggan, mengelompokkan pelanggan menjadi 2 kelompok, lalu melatih model untuk menebak pelanggan baru masuk kelompok yang mana.
